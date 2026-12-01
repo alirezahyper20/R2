@@ -194,9 +194,11 @@ cv.addEventListener('pointerdown', e => {
   for (const b of buttons()) {
     if (Math.hypot(e.clientX - b.x, e.clientY - b.y) < BTN_R + 6) {
       if (b.id === 'mute') S.muted = !S.muted;
-      if (b.id === 'reset' && confirm('Start a brand new farm? Your progress will be lost.')) {
-        try { localStorage.removeItem(SAVE_KEY); } catch (_) {}
-        resetting = true; location.reload();
+      if (b.id === 'reset') {
+        if (resetArm > 0) {
+          try { localStorage.removeItem(SAVE_KEY); } catch (_) {}
+          resetting = true; location.reload();
+        } else resetArm = 3;
       }
       return;
     }
@@ -221,7 +223,7 @@ document.addEventListener('touchmove', e => e.preventDefault(), { passive: false
 // Save / load
 // ---------------------------------------------------------------------------
 const SAVE_KEY = 'harvest-hustle-save-v1';
-let resetting = false;
+let resetting = false, resetArm = 0;
 function save() {
   if (resetting) return;
   try {
@@ -696,6 +698,7 @@ function updateEffects(dt) {
   }
   if (banner) { banner.t += dt; if (banner.t > 2.8) banner = null; }
   comboT -= dt; if (comboT <= 0) combo = 0;
+  resetArm = Math.max(0, resetArm - dt);
   S.cashShown += (S.cash - S.cashShown) * Math.min(1, dt * 10);
   if (Math.abs(S.cash - S.cashShown) < 0.5) S.cashShown = S.cash;
 }
@@ -1343,6 +1346,13 @@ function drawHUD(goal) {
     ctx.fillStyle = 'rgba(255,255,255,0.75)'; circ(joy.x, joy.y, 24); ctx.fill();
   }
   // buttons
+  if (resetArm > 0) {
+    const b = buttons()[1];
+    ctx.font = `800 14px ${FONT}`;
+    const tw = ctx.measureText('Tap 🔄 again to start a new farm').width + 24;
+    ctx.fillStyle = 'rgba(200,50,40,0.9)'; rr(b.x + 28, b.y - 16, tw, 32, 16); ctx.fill();
+    txt('Tap 🔄 again to start a new farm', b.x + 40, b.y + 1, 14, '#fff', 'left', null, 800);
+  }
   for (const b of buttons()) {
     ctx.fillStyle = 'rgba(45,30,18,0.6)'; circ(b.x, b.y, BTN_R); ctx.fill();
     ctx.font = `18px ${FONT}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
