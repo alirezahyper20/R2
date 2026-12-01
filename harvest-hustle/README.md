@@ -1,28 +1,28 @@
-# Harvest Hustle 🌾🥚🥧🍎🧃🥛
+# Harvest Valley: a farm tycoon story
 
-An original "carry-a-stack" farm arcade game like the gameplay shown in mobile ads:
-sweep through fields, pile goods high in your arms, feed machines, and rush orders to a hungry crowd.
+Grandpa Joe left you his overgrown farm in Willow Valley. Mr. Gray of MegaMart wants to pave it into a parking lot.
+Clear the land, build a farm business step by step, win over the town, and beat MegaMart at the Harvest Fair.
 
-**Play:** open `index.html` in any browser (phone or desktop). No install, no build, no dependencies.
+**Play:** open `index.html` in any browser (phone or desktop). No install, no build, no dependencies. Progress autosaves.
 
-## The loop
-- **Move:** drag anywhere (floating joystick) or WASD / arrow keys.
-- **Harvest:** walk through wheat (or under apple trees). Items fly into the stack in your arms.
-- **Produce:** stand on a building's dashed pad to drop ingredients; pick finished goods off its pallet.
-  - Coop: wheat → egg • Bakery: wheat + egg → pie • Juice Press: apple → juice • Cow Barn: wheat → milk
-- **Serve:** stand on the pad behind the blue counter. Collect the cash pile, then spend it on dashed price squares.
+## Story: 4 chapters, each with a guided goal chain, characters and a star rating
+1. **A Letter from Grandpa:** clear land, plant wheat, open a stall, hire workers, raise hens, restore Grandpa's barn.
+2. **Bread & Rivals:** MegaMart arrives. Buy the North Fields, build a windmill and bakery, fill the Mayor's order, win the Baking Contest.
+3. **Orchard Creek:** cross the creek: orchards, beehives, juice press, apple pies, Dairy Hills.
+4. **The Harvest Fair:** creamery, Harvest Cakes, out-sell MegaMart, deliver the Fair's grand order. Ending, then free play.
 
-## What keeps it exciting
-- **Combo streak:** finish orders within 7 s of each other for up to **x3 cash**. Big stacks mean long combos.
-- **Patience & tips:** from level 2, the front customer has a timer. Serve fast for a **speedy tip**, or they storm off and break your combo.
-- **VIPs 👑:** big mixed orders that pay **x3**.
-- **Rush Hour 🔥:** crowds pour in and every order pays **x2** for 25 s.
-- **Power-ups:** ⚡ speed, 🧲 magnet (huge harvest reach + cash collects itself), 💰 double cash.
-- **Golden wheat ✨:** rare stalks that burst into instant cash.
-- **Farm levels:** XP from orders; every level pays a reward and reveals new 🔒 builds.
-- **Quest chain 📜:** always a goal on screen, each with a cash reward.
-- **Expansion:** open the East Gate for an apple orchard, juice press and cow barn.
-- **Upgrades:** ⭐ building levels (faster, more storage), Bigger Arms (12 → 90 items), Fast Boots, Billboard (more customers & VIPs), Helper Training.
-- **Helpers:** Farmhand, Egg Runner and Apple Picker run your supply chains, and earn while you're away (offline earnings).
+## Management systems
+- **Tile map you build on:** tap a tile to build, tap a building to manage it. Clear trees and rocks; buy new land plots.
+- **Production chains:** wheat → eggs / flour / milk; flour + eggs → tarts; flour + apples → pies; flour + eggs + milk → Harvest Cake; apples → juice; milk → cheese.
+- **Placement strategy:** adjacency bonuses (coop next to a field, hive next to an orchard, creamery next to a dairy…), flowers and fountains raise stall prices, scarecrows protect fields.
+- **Workers & housing:** buildings need workers; cottages house them; wages and upkeep are paid every evening. Pause buildings to save money.
+- **Market:** shared storage with capacity, sell switches per product, demand that drops when you flood the market and recovers over time, automatic reserves for machines and orders.
+- **Orders board:** new contracts every morning with deadlines, rewards and reputation; story orders drive the plot.
+- **Reputation:** more villagers and better prices; unhappy customers and failed orders cost you.
+- **Research:** 12 permanent upgrades (irrigation, brick oven, ads, co-op wages, cold storage, gourmet recipes…).
+- **Daily events:** rain, crow raids, market days, festivals, heatwaves, MegaMart price wars.
+- **Rival:** MegaMart's daily sales vs yours (market share bar).
+- **Fail state:** three evenings in the red and the bank takes the farm (retry the chapter).
+- **Time controls:** pause, 1×, 2×, 4×.
 
-The yellow arrow always shows the next step. Progress saves automatically (🔄 twice = new farm, 🔊 = sound).
+Controls: drag to pan, pinch / mouse wheel to zoom, space to pause.
