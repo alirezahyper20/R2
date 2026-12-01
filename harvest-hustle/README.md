@@ -1,26 +1,28 @@
-# Harvest Hustle 🌾🥚🥧
+# Harvest Hustle 🌾🥚🥧🍎🧃🥛
 
-An original "carry-a-stack" farm game, like the gameplay shown in mobile ads:
-walk through the field to harvest wheat, feed the hens, bake pies, and fill customer orders.
+An original "carry-a-stack" farm arcade game like the gameplay shown in mobile ads:
+sweep through fields, pile goods high in your arms, feed machines, and rush orders to a hungry crowd.
 
 **Play:** open `index.html` in any browser (phone or desktop). No install, no build, no dependencies.
 
-## How to play
-- **Move:** drag anywhere on the screen (floating joystick), or use WASD / arrow keys.
-- **Harvest:** walk through ripe wheat. It flies into the stack in your arms.
-- **Feed machines:** stand on a dashed pad in front of a building to drop items in.
-  - Chicken Coop: 1 wheat → 1 egg
-  - Pie Bakery: 1 wheat + 1 egg → 1 pie
-- **Pick up products:** stand by the wooden pallet next to each building.
-- **Serve:** stand on the pad behind the blue counter. The front customer takes what they ordered.
-- **Cash:** customers pay onto the money pile. Walk over it to collect.
-- **Build & upgrade:** stand on a dashed price square to spend cash on it:
-  Chicken Coop → Pie Bakery / New Field / Bigger Arms → Fast Boots / Farmhand → Egg Runner.
-- **Bin:** drop unwanted items in the trash can if your hands are full.
+## The loop
+- **Move:** drag anywhere (floating joystick) or WASD / arrow keys.
+- **Harvest:** walk through wheat (or under apple trees). Items fly into the stack in your arms.
+- **Produce:** stand on a building's dashed pad to drop ingredients; pick finished goods off its pallet.
+  - Coop: wheat → egg • Bakery: wheat + egg → pie • Juice Press: apple → juice • Cow Barn: wheat → milk
+- **Serve:** stand on the pad behind the blue counter. Collect the cash pile, then spend it on dashed price squares.
 
-The yellow arrow and the hint at the top-left always show the next step.
-Progress saves automatically in the browser (🔄 button = new farm, 🔊 = sound).
+## What keeps it exciting
+- **Combo streak:** finish orders within 7 s of each other for up to **x3 cash**. Big stacks mean long combos.
+- **Patience & tips:** from level 2, the front customer has a timer. Serve fast for a **speedy tip**, or they storm off and break your combo.
+- **VIPs 👑:** big mixed orders that pay **x3**.
+- **Rush Hour 🔥:** crowds pour in and every order pays **x2** for 25 s.
+- **Power-ups:** ⚡ speed, 🧲 magnet (huge harvest reach + cash collects itself), 💰 double cash.
+- **Golden wheat ✨:** rare stalks that burst into instant cash.
+- **Farm levels:** XP from orders; every level pays a reward and reveals new 🔒 builds.
+- **Quest chain 📜:** always a goal on screen, each with a cash reward.
+- **Expansion:** open the East Gate for an apple orchard, juice press and cow barn.
+- **Upgrades:** ⭐ building levels (faster, more storage), Bigger Arms (12 → 90 items), Fast Boots, Billboard (more customers & VIPs), Helper Training.
+- **Helpers:** Farmhand, Egg Runner and Apple Picker run your supply chains, and earn while you're away (offline earnings).
 
-## Ideas for next steps
-- Wrap it as an Android/iOS app (e.g. Capacitor) or a PWA.
-- More products (milk → cheese, apples → juice), more customers, decorations to buy.
+The yellow arrow always shows the next step. Progress saves automatically (🔄 twice = new farm, 🔊 = sound).
